@@ -241,3 +241,11 @@ Real-cube mode is only offered when the page is served by this server, or by a w
 ```sh
 (cd server && npm ci) && npm test
 ```
+
+## License
+
+Copyright (C) 2026 Kristian Røste
+
+[AGPL-3.0-or-later](LICENSE): use, change and share it freely, but if you distribute a modified version, or let others use one over a network, you must offer them its source under the same license.
+
+Bundled third-party code keeps its own license: see [server/vendor/cubejs](server/vendor/cubejs/LICENSE).
